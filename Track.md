@@ -44,14 +44,24 @@ Unlink %id track from %f_id fragment
 * **Sample Call:** track unlink 4 6
 * **Notes**: you cannot unlink twice :)
 
-# track unlink
-Unlink %id track from %f_id fragment
+# track mute
+Inverts state of mute
 * **Params**
   * `id=[int]` - track's id
-  * `f_id=[int]` - fragment's id
 * **Success Response:**
   * **Content:** `none`
 * **Error Response:**
+  * **Content:** `Cannot find id`
+* **Sample Call:** track mute 4
+* **Notes**: you can do nothing or mute twice :)
+
+# track mute
+Inverts state of mute
+* **Params**
+  * `id=[int]` - track's id
+* **Success Response:**
   * **Content:** `none`
-* **Sample Call:** track unlink 4 6
-* **Notes**: you cannot unlink twice :)
+* **Error Response:**
+  * **Content:** `Cannot find id`
+* **Sample Call:** track mute 4
+* **Notes**: you can do nothing or mute twice :)
